@@ -1,0 +1,31 @@
+{
+    "manifest_version":3,
+    "name": "Coding With Amaan",
+    "version":"1.1",
+
+    "background":{
+        "service_worker":"background.js"
+    },
+
+
+    "content_scripts":[
+        {
+            "matches":[
+                "<all_urls>"
+            ],
+            "js": ["content.js"]
+            
+        }
+    ],
+    "action":{
+        "default_icon":{
+            "16":"takumipng.png",
+            "48":"takumipng.png",
+            "128":"takumipng.png"
+        }
+    },
+      "permissions": ["tabs"],
+      "web_accessible_resources":[{"resources":["myImage.jpeg"],
+                                "matches":["<all_urls>"]
+      }]
+}   
